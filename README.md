@@ -14,7 +14,8 @@ No manual HTML/CSS coding was performed — everything was created using prompt 
 - Mobile-friendly layout
 
 ### 🔗 Live Website
-https://<username>.github.io/<repo-name>/
+(https://shivprasad7-hub.github.io/ai-website/)
+https://shivprasad7-hub.github.io/ai-website/
 
 ### 🛠 Tools Used
 - ChatGPT
